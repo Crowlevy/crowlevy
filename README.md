@@ -61,12 +61,12 @@ São 10 sistemas em produção, desenvolvidos na Axxos. O código é fechado, ma
 
 ## Stack
 
-| | |
-|---|---|
-| **Linguagens** | TypeScript, Rust |
-| **Backend** | NestJS, Node.js, PostgreSQL |
-| **Frontend** | Next.js, React |
-| **Infra** | Docker, AWS |
+<table>
+  <tr><td><b>Linguagens</b></td><td>TypeScript, Rust</td></tr>
+  <tr><td><b>Backend</b></td><td>NestJS, Node.js, PostgreSQL</td></tr>
+  <tr><td><b>Frontend</b></td><td>Next.js, React</td></tr>
+  <tr><td><b>Infra</b></td><td>Docker, AWS</td></tr>
+</table>
 
 ## Escrevo sobre
 
