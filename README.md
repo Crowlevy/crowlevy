@@ -1,82 +1,77 @@
-<h1 align="center">Software Engineer, Pentester & Founder | CEO @Lumethros</h1>
-
 <p align="center">
-  <a href="https://github.com/crowlevy?tab=followers">
-    <img src="https://img.shields.io/github/followers/crowlevy?label=Seguidores&style=for-the-badge&logo=github" alt="GitHub Followers" />
-  </a>
-  <a href="https://github.com/crowlevy?tab=repositories&sort=stargazers">
-    <img src="https://img.shields.io/github/stars/crowlevy?label=Estrelas&style=for-the-badge&logo=github" alt="Total Stars" />
-  </a>
-  <a href="https://visitor-badge.laobi.icu/badge?page_id=crowlevy">
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=crowlevy" alt="Profile Views" />
+  <a href="https://joaopmendes.dev">
+    <img src="./assets/hero.webp" width="100%" alt="João Pedro Mendes. Do requisito à produção." />
   </a>
 </p>
 
----
-
-## Sobre Mim
-
-- Atualmente: Sou fundador e CEO da Lumethros, onde aplico tecnologia e inovação para criar soluções digitais estratégicas que geram resultados reais para empresas.
-- Estudando: Cloud Security, Exploits Web, e AI aplicada à Segurança
-- Posso te ajudar com: Desenvolvimento Backend, Segurança de Aplicações, e Boas Práticas de Código
-- Foco atual: Cloud Security e Pentest avançado
-- Hobbies: CTFs, Ethical Hacking e Games
-
----
-
-## Tecnologias & Ferramentas
-
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,py,php,cs,cpp,nodejs,react,ts,nextjs,postgres,jquery,linux,mysql,git" alt="Tech stack" />
-  </a>
+  <a href="https://joaopmendes.dev"><b>Portfólio</b></a> &nbsp;·&nbsp;
+  <a href="https://joaopmendes.dev/blog"><b>Blog</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/joaomendesdev/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@joaopmendesdev"><b>YouTube</b></a> &nbsp;·&nbsp;
+  <a href="mailto:contato@joaopmendes.dev"><b>contato@joaopmendes.dev</b></a>
 </p>
 
----
+Engenheiro de software na **Axxos Tecnologia**, em Diamantina (MG). Trabalho com backend e integrações: levo sistemas do requisito à produção e escrevo sobre as decisões no caminho.
 
-## Minhas Estatísticas no GitHub
+<img src="./assets/terminal.svg" width="100%" alt="Terminal com o logo em ASCII e um resumo: Software Engineer na Axxos Tecnologia, Diamantina (MG), backend e integrações, TypeScript, Rust, NestJS, Next.js, PostgreSQL, Docker e AWS." />
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=crowlevy&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crowlevy&layout=compact&theme=tokyonight&custom_title=Linguagens+Mais+Usadas" alt="Top Languages" />
-</p>
+## Código aberto
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Crowlevy/Marsh"><img src="./assets/marsh.webp" width="100%" alt="marsh: eu construí um controle de versão do zero" /></a>
+      <h3><a href="https://github.com/Crowlevy/Marsh">marsh</a></h3>
+      <p>Controle de versão feito do zero em Rust. Não é wrapper do git: tem formato próprio em disco, objetos por SHA-256 com zstd, diff de Myers escrito à mão, merge 3-way e uma TUI para navegar o grafo de commits.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Crowlevy/rinha-de-backend-rust"><img src="./assets/rinha.webp" width="100%" alt="946 de 1000 pontos na Rinha de Backend, em Rust" /></a>
+      <h3><a href="https://github.com/Crowlevy/rinha-de-backend-rust">Rinha de Backend em Rust</a></h3>
+      <p>Refiz duas edições da Rinha da Codecon em Rust: 946 pontos no encurtador de URL e 914 no PIX, de 1000. Com os números brutos e o relato do deadlock que só apareceu sob carga.</p>
+    </td>
+  </tr>
+</table>
 
-## GitHub Streaks
+```console
+$ marsh init
+☄ a new comet is born — repositório marsh inicializado em /meu/projeto
+```
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=crowlevy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+## No ar
 
----
+São 10 sistemas em produção, desenvolvidos na Axxos. O código é fechado, mas os cases são abertos:
 
-## Troféus do GitHub
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://joaopmendes.dev/projects/stone-destino-chile"><img src="./assets/stone.webp" width="100%" alt="Tela do projeto Stone, Destino Chile" /></a>
+      <p><b><a href="https://joaopmendes.dev/projects/stone-destino-chile">Stone, Destino Chile</a></b><br />Ranking de vendas em tempo real, com cada ponto rastreável até a venda.</p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://joaopmendes.dev/projects/cliax"><img src="./assets/cliax.webp" width="100%" alt="Tela do projeto Cliax" /></a>
+      <p><b><a href="https://joaopmendes.dev/projects/cliax">Cliax</a></b><br />A clínica inteira em um só lugar: agenda, prontuário, vendas e cobrança.</p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://joaopmendes.dev/projects/axxos-crm"><img src="./assets/crm.webp" width="100%" alt="Tela do projeto Axxos CRM" /></a>
+      <p><b><a href="https://joaopmendes.dev/projects/axxos-crm">Axxos CRM</a></b><br />Orientado a eventos: fechar a venda dispara contrato, comissão e onboarding.</p>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=crowlevy&theme=tokyonight&no-frame=true&row=1&&margin-w=15" alt="Trophies" />
-</p>
+## Stack
 
----
+| | |
+|---|---|
+| **Linguagens** | TypeScript, Rust |
+| **Backend** | NestJS, Node.js, PostgreSQL |
+| **Frontend** | Next.js, React |
+| **Infra** | Docker, AWS |
 
-## Projetos Recentes
+## Escrevo sobre
 
--  Projetos de Sniffer Para Pentest
--  Projetos de Algoritmos de criptografia  
--  Plataforma de Controle de Projetos em Java e Spring Boot   
+- [Refiz duas edições da Rinha de Backend em Rust: 946 e 914 de 1000 pontos](https://joaopmendes.dev/blog/rinha-de-backend-em-rust)
+- [marsh: eu construí um controle de versão do zero (e o que aprendi)](https://joaopmendes.dev/blog/marsh-vcs-do-zero)
+- [Como um VCS funciona por dentro: object store, índice e o DAG de commits](https://joaopmendes.dev/blog/como-funciona-um-vcs-por-dentro)
 
->  Confira mais nos meus [repositórios públicos](https://github.com/crowlevy?tab=repositories)
-
----
-
-## Fale Comigo
-
-- [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-pedro-ceo-lumethros-7a3866283/)  
-- [Email](mailto:seuemail@gmail.com)
-- Conheça a Lumethros: [LinkedIn](https://www.linkedin.com/in/lumethros-ag%C3%AAncia-de-marketing-a6214b380/)  
-- Obrigado por estar aqui!
----
-
-<p align="center">
-  Feito por Crowlevy | Última atualização automática: <!--START_SECTION:updated_date--><!--END_SECTION:updated_date-->
-</p>
+<p align="center"><br /><sub>Tem um sistema para tirar do papel? <a href="mailto:contato@joaopmendes.dev">Me escreve</a>.</sub></p>
