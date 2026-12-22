@@ -38,40 +38,17 @@ $ marsh init
 ☄ a new comet is born — repositório marsh inicializado em /meu/projeto
 ```
 
-## No ar
-
-São 10 sistemas em produção, desenvolvidos na Axxos. O código é fechado, mas os cases são abertos:
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://joaopmendes.dev/projects/stone-destino-chile"><img src="./assets/stone.webp" width="100%" alt="Tela do projeto Stone, Destino Chile" /></a>
-      <p><b><a href="https://joaopmendes.dev/projects/stone-destino-chile">Stone, Destino Chile</a></b><br />Ranking de vendas em tempo real, com cada ponto rastreável até a venda.</p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://joaopmendes.dev/projects/cliax"><img src="./assets/cliax.webp" width="100%" alt="Tela do projeto Cliax" /></a>
-      <p><b><a href="https://joaopmendes.dev/projects/cliax">Cliax</a></b><br />A clínica inteira em um só lugar: agenda, prontuário, vendas e cobrança.</p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://joaopmendes.dev/projects/axxos-crm"><img src="./assets/crm.webp" width="100%" alt="Tela do projeto Axxos CRM" /></a>
-      <p><b><a href="https://joaopmendes.dev/projects/axxos-crm">Axxos CRM</a></b><br />Orientado a eventos: fechar a venda dispara contrato, comissão e onboarding.</p>
-    </td>
-  </tr>
-</table>
-
 ## Stack
 
-<table>
-  <tr><td><b>Linguagens</b></td><td>TypeScript, Rust</td></tr>
-  <tr><td><b>Backend</b></td><td>NestJS, Node.js, PostgreSQL</td></tr>
-  <tr><td><b>Frontend</b></td><td>Next.js, React</td></tr>
-  <tr><td><b>Infra</b></td><td>Docker, AWS</td></tr>
-</table>
+<img src="./assets/stack.svg" width="100%" alt="O caminho de uma requisição: Next.js e React na interface, NestJS e Node.js nas regras e integrações, PostgreSQL nos dados, com Docker e AWS em volta e TypeScript na tela e no servidor. Em outra pista, Rust: marsh e Rinha de Backend." />
 
-## Escrevo sobre
+## Escrevo sobre as decisões no caminho
 
-- [Refiz duas edições da Rinha de Backend em Rust: 946 e 914 de 1000 pontos](https://joaopmendes.dev/blog/rinha-de-backend-em-rust)
-- [marsh: eu construí um controle de versão do zero (e o que aprendi)](https://joaopmendes.dev/blog/marsh-vcs-do-zero)
-- [Como um VCS funciona por dentro: object store, índice e o DAG de commits](https://joaopmendes.dev/blog/como-funciona-um-vcs-por-dentro)
+<a href="https://joaopmendes.dev/blog/rinha-de-backend-em-rust"><img src="./assets/post-rinha.svg" width="100%" alt="Refiz duas edições da Rinha de Backend em Rust: 946 e 914 de 1000 pontos" /></a>
+<a href="https://joaopmendes.dev/blog/marsh-vcs-do-zero"><img src="./assets/post-marsh.svg" width="100%" alt="marsh: eu construí um controle de versão do zero (e o que aprendi)" /></a>
+<a href="https://joaopmendes.dev/blog/como-funciona-um-vcs-por-dentro"><img src="./assets/post-vcs.svg" width="100%" alt="Como um VCS funciona por dentro: object store, índice e o DAG de commits" /></a>
+<a href="https://joaopmendes.dev/blog/vibe-coding-divida-tecnica-que-ninguem-mede"><img src="./assets/post-vibe.svg" width="100%" alt="Vibe Coding e a Dívida Técnica que Ninguém Está Medindo" /></a>
+
+<p align="right"><a href="https://joaopmendes.dev/blog"><b>Ver os 11 posts →</b></a></p>
 
 <p align="center"><br /><sub>Tem um sistema para tirar do papel? <a href="mailto:contato@joaopmendes.dev">Me escreve</a>.</sub></p>
