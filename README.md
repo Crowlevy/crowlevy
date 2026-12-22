@@ -40,7 +40,7 @@ $ marsh init
 
 ## Stack
 
-<img src="./assets/stack.svg" width="100%" alt="O caminho de uma requisição: Next.js e React na interface, NestJS e Node.js nas regras e integrações, PostgreSQL nos dados, com Docker e AWS em volta e TypeScript na tela e no servidor. Em outra pista, Rust: marsh e Rinha de Backend." />
+<img src="./assets/stack.svg" width="100%" alt="TypeScript, Rust, NestJS, Next.js, PostgreSQL, React, Node.js, Docker e AWS." />
 
 ## Escrevo sobre as decisões no caminho
 
